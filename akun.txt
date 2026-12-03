@@ -1,0 +1,1 @@
+trojan://d39d9aa2-51e3-4d20-91d7-4bf3c5590dfa@bansos.sunekvpn.cc.cd:443?path=/trojan&security=tls&host=bansos.sunekvpn.cc.cd&type=ws&sni=bansos.sunekvpn.cc.cd#sunek-hahsa
